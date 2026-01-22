@@ -1,0 +1,24 @@
+[*]
+[*] GTKWave Analyzer v3.3.116 (w)1999-2023 BSI
+[*] Thu Jan 15 04:21:51 2026
+[*]
+[dumpfile] "/home/simonque/Documents/code/verilog/encoders_decoders/decoder_16/waveform.vcd"
+[dumpfile_mtime] "Thu Jan 15 04:21:18 2026"
+[dumpfile_size] 703
+[savefile] "/home/simonque/Documents/code/verilog/encoders_decoders/decoder_16/waveform.gtkw"
+[timestart] 0
+[size] 2560 1353
+[pos] -33 -33
+*-5.110536 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] decoder_16_tb.
+[sst_width] 239
+[signals_width] 166
+[sst_expanded] 1
+[sst_vpaned_height] 421
+@22
+decoder_16_tb.decoder_16_DUT.binary_in[3:0]
+decoder_16_tb.decoder_16_DUT.decoder_out[15:0]
+@29
+decoder_16_tb.decoder_16_DUT.enable
+[pattern_trace] 1
+[pattern_trace] 0

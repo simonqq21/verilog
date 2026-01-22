@@ -1,0 +1,68 @@
+$date
+	Wed Dec 24 23:49:48 2025
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module tb_jk $end
+$scope module jk0 $end
+$var wire 1 ! clk $end
+$var wire 1 " j $end
+$var wire 1 # k $end
+$var reg 1 $ q $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+x$
+0#
+0"
+0!
+$end
+#5
+1!
+#10
+0!
+#15
+1!
+#20
+1#
+0!
+#25
+0$
+1!
+#30
+0!
+#35
+1!
+#40
+0#
+1"
+0!
+#45
+1$
+1!
+#50
+0!
+#55
+1!
+#60
+1#
+0!
+#65
+0$
+1!
+#70
+0!
+#75
+1$
+1!
+#80
+0!

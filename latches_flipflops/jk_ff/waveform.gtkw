@@ -1,0 +1,24 @@
+[*]
+[*] GTKWave Analyzer v3.3.116 (w)1999-2023 BSI
+[*] Thu Dec 25 05:24:37 2025
+[*]
+[dumpfile] "/home/simonque/Documents/code/verilog/jk_ff/waveform.vcd"
+[dumpfile_mtime] "Thu Dec 25 05:24:08 2025"
+[dumpfile_size] 602
+[savefile] "/home/simonque/Documents/code/verilog/jk_ff/waveform.gtkw"
+[timestart] 0
+[size] 2560 1353
+[pos] -90 -90
+*-4.791901 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] tb_jk_ff.
+[sst_width] 239
+[signals_width] 78
+[sst_expanded] 1
+[sst_vpaned_height] 421
+@28
+tb_jk_ff.jk0.clk
+tb_jk_ff.jk0.j
+tb_jk_ff.jk0.k
+tb_jk_ff.jk0.q
+[pattern_trace] 1
+[pattern_trace] 0

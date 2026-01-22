@@ -1,0 +1,27 @@
+[*]
+[*] GTKWave Analyzer v3.3.116 (w)1999-2023 BSI
+[*] Thu Dec 25 04:20:43 2025
+[*]
+[dumpfile] "/home/simonque/Documents/code/verilog/arbiter/waveform.vcd"
+[dumpfile_mtime] "Thu Dec 25 04:18:38 2025"
+[dumpfile_size] 745
+[savefile] "/home/simonque/Documents/code/verilog/arbiter/waveform.gtkw"
+[timestart] 0
+[size] 2560 1353
+[pos] -180 -180
+*-3.591901 62 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 239
+[signals_width] 78
+[sst_expanded] 1
+[sst_vpaned_height] 421
+@28
+arbiter_tb.clock
+arbiter_tb.reset
+arbiter_tb.req0
+@29
+arbiter_tb.req1
+@28
+arbiter_tb.gnt0
+arbiter_tb.gnt1
+[pattern_trace] 1
+[pattern_trace] 0

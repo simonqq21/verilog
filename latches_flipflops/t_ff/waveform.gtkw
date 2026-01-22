@@ -1,0 +1,25 @@
+[*]
+[*] GTKWave Analyzer v3.3.116 (w)1999-2023 BSI
+[*] Thu Jan 15 07:26:18 2026
+[*]
+[dumpfile] "/home/simonque/Documents/code/verilog/latches_flipflops/t_ff/waveform.vcd"
+[dumpfile_mtime] "Thu Jan 15 07:25:45 2026"
+[dumpfile_size] 634
+[savefile] "/home/simonque/Documents/code/verilog/latches_flipflops/t_ff/waveform.gtkw"
+[timestart] 0
+[size] 2560 1353
+[pos] -73 -73
+*-5.423658 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] t_ff_tb.
+[sst_width] 239
+[signals_width] 78
+[sst_expanded] 1
+[sst_vpaned_height] 421
+@28
+t_ff_tb.t_ff_DUT.clk
+t_ff_tb.t_ff_DUT.reset
+t_ff_tb.t_ff_DUT.t
+@29
+t_ff_tb.t_ff_DUT.q
+[pattern_trace] 1
+[pattern_trace] 0

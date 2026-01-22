@@ -1,0 +1,26 @@
+[*]
+[*] GTKWave Analyzer v3.3.116 (w)1999-2023 BSI
+[*] Thu Dec 25 06:55:52 2025
+[*]
+[dumpfile] "/home/simonque/Documents/code/verilog/counter/waveform.vcd"
+[dumpfile_mtime] "Thu Dec 25 06:54:10 2025"
+[dumpfile_size] 686
+[savefile] "/home/simonque/Documents/code/verilog/counter/waveform.gtkw"
+[timestart] 0
+[size] 2560 1353
+[pos] -90 -90
+*-4.635856 144 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] counter_tb.
+[sst_width] 239
+[signals_width] 158
+[sst_expanded] 1
+[sst_vpaned_height] 421
+@28
+counter_tb.counter_DUT.clock
+counter_tb.counter_DUT.reset
+@29
+counter_tb.counter_DUT.enable
+@22
+counter_tb.counter_DUT.counter_out[3:0]
+[pattern_trace] 1
+[pattern_trace] 0

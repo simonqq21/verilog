@@ -1,0 +1,23 @@
+[*]
+[*] GTKWave Analyzer v3.3.116 (w)1999-2023 BSI
+[*] Mon Dec 29 10:12:52 2025
+[*]
+[dumpfile] "/home/simonque/Documents/code/verilog/udp_demo/waveform.vcd"
+[dumpfile_mtime] "Mon Dec 29 10:12:24 2025"
+[dumpfile_size] 559
+[savefile] "/home/simonque/Documents/code/verilog/udp_demo/waveform.gtkw"
+[timestart] 0
+[size] 1000 600
+[pos] -1 -1
+*-1.606035 9 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 239
+[signals_width] 78
+[sst_expanded] 1
+[sst_vpaned_height] 159
+@28
+udp_body_tb.a
+udp_body_tb.b
+@29
+udp_body_tb.c
+[pattern_trace] 1
+[pattern_trace] 0
